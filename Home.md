@@ -89,7 +89,7 @@ The GLDS algorithmuses first order statistics of local property values based on 
 
 ## A4. Neighborhood gray tone difference matrix (NGTDM) method
 
-NGTDM corresponds to visual properties of texture. L
+NGTDM corresponds to visual properties of texture.
 
 1. Coarseness
 2. Contrast
