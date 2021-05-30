@@ -1,13 +1,3 @@
-![](RackMultipart20210530-4-ayhgvm_html_708615f647322113.png)
-
-Aristotle University of Thessaloniki
-
-School of Electrical and Computer Engineering
-
-Department of Electronics and Computer Engineering
-
-# SYMPTOMATIC VS ASYMPTOMATIC PLAQUE CLASSIFICATION IN CAROTID ULTRASOUND
-
 # Contents
 
 [Appendix A.Textural Features](#_Toc73269140)
