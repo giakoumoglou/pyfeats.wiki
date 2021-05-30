@@ -15,7 +15,7 @@ which is the empirical probability density function for single pixels. FOS/SF co
 9. Minimal Gray Level
 10. Maximal Grey Level
 11. Coefficient of Variation
-12. (10,25,75,90)
+12. (10,25,75,90)-Percentiles
 13. Histogram Width
 
 ## A2. Gray Level Co-occurrence Matrix (GLCM) method or Spatial Gray Level Dependence Matrix (SGLDM) method
